@@ -1,0 +1,464 @@
+body {
+  font-family: "Tahoma", sans-serif;
+  margin: 0;
+  direction: rtl;
+  background: #f4f6f9;
+  color: #333;
+  text-align: center;
+}
+
+header {
+  background: linear-gradient(to left, #e91e63, #9c27b0);
+  color: white;
+  padding: 40px 20px;
+}
+
+header h1 {
+  font-size: 40px;
+  margin: 0;
+}
+
+header p {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+section {
+  padding: 30px 20px;
+  margin: 10px auto;
+  width: 80%;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #e91e63;
+}
+
+.services ul {
+  list-style: none;
+  padding: 0;
+}
+
+.services li {
+  background: #fce4ec;
+  margin: 8px;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+video {
+  width: 60%;
+  border-radius: 10px;
+}
+
+footer {
+  background: #333;
+  color: white;
+  padding: 15px;
+  margin-top: 20px;
+}.navbar {
+  background: #333;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: #e91e63;
+}
+/* ===== General Style ===== */
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+  background: #f7f7f7;
+}
+
+h1, h2, h3 {
+  margin: 10px 0;
+}
+
+section {
+  padding: 30px 20px;
+  text-align: center;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  background: #333;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  text-align: center;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: #e91e63;
+}
+
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  background: linear-gradient(to left, #e91e63, #9c27b0);
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.cta {
+  background: white;
+  color: #e91e63;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.cta:hover {
+  background: #fce4ec;
+}
+
+/* ===== About Section ===== */
+#about {
+  background: white;
+  border-radius: 10px;
+  margin: 10px auto;
+  width: 80%;
+}
+
+/* ===== Services Section ===== */
+#services {
+  background: #fff;
+  border-radius: 10px;
+  margin: 10px auto;
+  width: 80%;
+}
+
+/* ===== Video Section ===== */
+.video video {
+  width: 70%;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+/* ===== Contact Section ===== */
+.contact {
+  background: white;
+  padding: 30px 20px;
+  margin: 20px auto;
+  width: 80%;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+.contact input,
+.contact textarea {
+  width: 60%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: Tahoma, sans-serif;
+}
+
+.contact textarea {
+  height: 100px;
+  resize: none;
+}
+
+.contact button {
+  background: #e91e63;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.contact button:hover {
+  background: #c2185b;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #333;
+  color: white;
+  padding: 10px;
+  text-align: center;
+  margin-top: 20px;
+}
+section {
+  padding: 30px 20px;
+  text-align: center;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  background: #333;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  text-align: center;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: #e91e63;
+}
+
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  background: linear-gradient(to left, #e91e63, #9c27b0);
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.cta {
+  background: white;
+  color: #e91e63;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.cta:hover {
+  background: #fce4ec;
+}
+
+/* ===== About Section ===== */
+#about {
+  background: white;
+  border-radius: 10px;
+  margin: 10px auto;
+  width: 80%;
+}
+
+/* ===== Services Section ===== */
+#services {
+  background: #fff;
+  border-radius: 10px;
+  margin: 10px auto;
+  width: 80%;
+}
+
+/* ===== Video Section ===== */
+.video video {
+  width: 70%;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+/* ===== Contact Section ===== */
+.contact {
+  background: white;
+  padding: 30px 20px;
+  margin: 20px auto;
+  width: 80%;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+.contact input,
+.contact textarea {
+  width: 60%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: Tahoma, sans-serif;
+}
+
+.contact textarea {
+  height: 100px;
+  resize: none;
+}
+
+.contact button {
+  background: #e91e63;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.contact button:hover {
+  background: #c2185b;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #333;
+  color: white;
+  padding: 10px;
+  text-align: center;
+  margin-top: 20px;
+}
+/* ===== Services Table Style ===== */
+.services-table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.services-table th,
+.services-table td {
+  padding: 15px;        /* ← هذه تضيف المسافة الداخلية */
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.services-table th {
+  background: #f7d6e0;
+  color: #c2185b;
+  font-weight: bold;
+}
+
+.services-table tr:hover {
+  background: #fce4ec;
+}
+.gallery {
+  text-align: center;
+  margin: 40px auto;
+}
+
+.gallery-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.gallery-container img {
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.gallery-container img:hover {
+  transform: scale(1.05);
+}
+.pricing {
+  text-align: center;
+  margin: 50px auto;
+}
+
+.pricing h2 {
+  color: #d6336c;
+  margin-bottom: 20px;
+}
+
+.pricing-table {
+  width: 80%;
+  margin: auto;
+  border-collapse: collapse;
+  font-size: 18px;
+}
+
+.pricing-table th,
+.pricing-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+}
+
+.pricing-table th {
+  background-color: #d6336c;
+  color: white;
+}
+
+.pricing-table tr:nth-child(even) {
+  background-color: #fce4ec;
+}
+
+.pricing-table tr:hover {
+  background-color: #f8bbd0;
+}
+.about h3 {
+  color: #b84a6f;
+  margin-top: 20px;
+}
+
+.about p {
+  line-height: 1.8;
+}
+html { scroll-behavior: smooth; }
+.cta-button {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #b03a6f;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+.cta-button:hover {
+  background-color: #8f2d57;
+}
+
+
+
+
